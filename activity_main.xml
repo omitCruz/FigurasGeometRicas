@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Vistas.MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:src="@mipmap/triangulo"
+            android:contentDescription="Logo" />
+
+        <TextView
+            android:id="@+id/tituloPrincipal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Calculadora de Figuras Geométricas"
+            android:textAlignment="center"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- === MENÚ PRINCIPAL === -->
+        <LinearLayout
+            android:id="@+id/layoutMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="Selecciona una figura:"
+                android:textSize="18sp"
+                android:textAlignment="center" />
+
+            <Button
+                android:id="@+id/btnTriangulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Triángulo"
+                android:layout_marginTop="15dp" />
+
+            <Button
+                android:id="@+id/btnCuadrado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuadrado"
+                android:layout_marginTop="15dp" />
+
+            <Button
+                android:id="@+id/btnCirculo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Círculo"
+                android:layout_marginTop="15dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutTriangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Triángulo"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <EditText
+                android:id="@+id/edtL1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Lado 1"
+                android:inputType="numberDecimal"
+                android:textAlignment="center"
+                android:layout_marginTop="15dp" />
+
+            <EditText
+                android:id="@+id/edtL2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Lado 2"
+                android:inputType="numberDecimal"
+                android:textAlignment="center"
+                android:layout_marginTop="10dp" />
+
+            <EditText
+                android:id="@+id/edtL3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Lado 3"
+                android:inputType="numberDecimal"
+                android:textAlignment="center"
+                android:layout_marginTop="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="15dp">
+                <Button
+                    android:id="@+id/btnArea"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Área"
+                    android:layout_margin="6dp"/>
+                <Button
+                    android:id="@+id/btnPerimetro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perímetro"
+                    android:layout_margin="6dp"/>
+                <Button
+                    android:id="@+id/btnTipo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tipo"
+                    android:layout_margin="6dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnVolverTriangulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Volver al menú"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutCuadrado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuadrado"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <EditText
+                android:id="@+id/edtLadoCuadrado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Lado"
+                android:inputType="numberDecimal"
+                android:textAlignment="center"
+                android:layout_marginTop="15dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="15dp">
+                <Button
+                    android:id="@+id/btnAreaCuadrado"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Área"
+                    android:layout_margin="6dp"/>
+                <Button
+                    android:id="@+id/btnPerimetroCuadrado"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perímetro"
+                    android:layout_margin="6dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnVolverCuadrado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Volver al menú"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutCirculo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Círculo"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <EditText
+                android:id="@+id/edtRadioCirculo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Radio"
+                android:inputType="numberDecimal"
+                android:textAlignment="center"
+                android:layout_marginTop="15dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="15dp">
+                <Button
+                    android:id="@+id/btnAreaCirculo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Área"
+                    android:layout_margin="6dp"/>
+                <Button
+                    android:id="@+id/btnPerimetroCirculo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perímetro"
+                    android:layout_margin="6dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnVolverCirculo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Volver al menú"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txvRes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Resultado:"
+            android:textAlignment="center"
+            android:textSize="18sp"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginHorizontal="10dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
